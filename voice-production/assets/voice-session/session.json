@@ -1,0 +1,11 @@
+{
+  "title": "试听会双人播报示例",
+  "language": "zh-CN",
+  "deliverable": "双人配音录制单",
+  "target_duration_s": null,
+  "script_policy": "保留原文，单列读法",
+  "time_unit": "s",
+  "lines": "src/lines.tsv",
+  "roles": "src/roles.tsv",
+  "pronunciations": "src/pronunciations.tsv"
+}

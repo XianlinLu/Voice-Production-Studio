@@ -1,0 +1,3 @@
+role_id	role_name	language	voice_id	direction
+host	主持人	zh-CN		像在替第一次来的听众发问，语速轻快。
+guide	现场向导	zh-CN		像在门口迎接听众，报地点和时间时稍慢。
