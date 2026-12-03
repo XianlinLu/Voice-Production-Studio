@@ -1,0 +1,11 @@
+{
+  "fps": "24",
+  "width": 1280,
+  "height": 720,
+  "total_frames": 96,
+  "mix": null,
+  "shots": [
+    {"id": "S01", "source": "rushes/platform.mp4", "in_frame": 12, "frames": 48},
+    {"id": "S02", "source": "rushes/door.mp4", "in_frame": 6, "frames": 48}
+  ]
+}

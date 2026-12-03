@@ -1,0 +1,3 @@
+shot_id	timeline_in_frame	timeline_out_exclusive	purpose	picture_and_action	camera_and_light	continuity	sound	source	source_in_frame	version
+S01	0	48	建立人物和车门的位置	站台上的人把手机扣向掌心	固定中景，顶灯照亮近侧肩膀	车门在画面右侧，视线向右	关门提示音先于切点进入	rushes/platform.mp4	12	v01
+S02	48	96	揭示她选择留在原地	切到门缝，远处人物静止，门扇合拢	固定近景，保留同侧顶光	门在同一侧，动作接上前镜	门锁落下，站台底声延续	rushes/door.mp4	6	v01
