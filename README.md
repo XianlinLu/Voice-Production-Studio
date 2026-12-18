@@ -1,35 +1,138 @@
-# Film Production Studio · 专业影视制作
+# Voice Production Studio · 语音制作
 
-将一个创意、一批素材或一条参考片，推进到能审、能改、能交付的影片。适用于 Lumi 和 Lumina AI Studio 的剧情短片、预告片、品牌片、纪录片、动画及已有素材剪辑。也可以只委托一项，例如出分镜、做纸上剪辑或审查粗剪。
+把一段台词写成 SeedAudio 1.5 可以使用的语音提示词。在 Lumina Canvas 里，先挑一句最难念的原话试听，选好停顿和重音，再录完整旁白。也可以只取提示词，交给自己的语音工具。
 
-**[下载可导入的影视版 ZIP](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/film-production-studio.zip)** · [查看 Skill 入口](voice-production/SKILL.md) · [English guide](#english-guide)
+**[下载语音 Skill ZIP](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/voice-production-studio-audio.zip)** · [查看 SKILL.md](voice-production-studio/SKILL.md) · [实操教程](#实操教程) · [English guide](#english-guide)
 
-## 在 AI Studio 使用
+需要从剧本、分镜做到剪辑和交付？[下载影视版 ZIP](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/film-production-studio.zip) · [影视版使用说明](docs/film-production-studio.md)
 
-1. 下载上方的 `film-production-studio.zip`。在方舟 Agent 的 Skills 管理页上传这个压缩包，并在目标 Studio Agent 上启用该 Skill。首次安装可新建，已有版本时使用当前环境提供的更新入口。仓库名和技能标识 `voice-production` 延续上一版，原 ZIP 下载地址也指向本影视版。
-2. 在会话里给出要做的片子、用途和已有素材。区分“允许剪进片子”的素材和“只借鉴手法”的参考片。可以指定片长、比例、作品语言、预算或先交哪一步。Lumi 默认用中文沟通，Lumina 默认用英文沟通。
-3. 先在 Studio 原生问题卡上选导演方案。审看剧本、分镜、候选素材或样片后，提交选择才能推进相应步骤。可以选修改并说明要改的镜号或时间码。宿主需向 Agent 开放原生提问能力，实际选项和分页样式由 Studio 渲染。生成素材和渲染成片还需相应工具和可用的项目素材。
+## 成片对照
 
-**创作示例** “把我上传的车站夜景和两条人物素材剪成 45 秒品牌短片。先给三个结尾，保留车门提示音。方案确认后做分镜；出横版母版和一个竖版结尾。”
+点击画面播放，**点扬声器打开声音**。左边是 Genmedia 原片，右边是 Lumina 使用语音 Skill 制作的版本。两版的画面、脚本和片长也有差异，建议按下方的时间点听一句完整的旁白。
 
-**单项示例** “这次只要 30 秒预告片的分镜。附件 A 是定稿，B 只参考剪辑节奏。每个镜头列明时长、构图、动作和声音切点。”
+### 宇宙大爆炸 · 长术语在哪里换气？
 
-## 制作与交付
+听右侧 **00:57–01:04**。留意“身边”之后的停顿，再听“宇宙微波背景辐射”这八个字能否一口气听清。
 
-电影主流程依次完成**调研、提案、剧本、分镜、素材、剪辑、合成和交付**。参考片驱动的项目在提案确认后先审一段可播放的代表性样片。剪辑阶段保留源时间码和版本。合成阶段完成项目约定的调色、声音和字幕，再对导出的实际文件做技术检查与声画审看。纪录片以真实选材和纸上剪辑为核心，角色动画另审角色设计和动作计划。完整映射覆盖 OpenMontage 的 12 条片种流程。[片种表](voice-production/references/production-routes.md) · [导演与制片手册](voice-production/references/directing.md) · [剪辑与验收](voice-production/references/postproduction.md)
+<table>
+<tr><th width="50%">Genmedia 原片 · 1:51</th><th width="50%">Lumina + Skill · 1:36</th></tr>
+<tr>
+<td>
 
-包内包含按帧填写的镜头表、JSON 时间线和可选的 Python 剪辑工具。有 FFmpeg / ffprobe 的环境可用它从现有素材导出 H.264 直切粗剪并检查成片规格。配音、复杂合成、音乐及视频生成使用宿主已有的能力。当前验证范围包括本地压缩包、实际媒体拼接与解码检查；Lumi / Lumina 的原生卡及渲染仍待有权限的 Studio 会话联测。
+https://github.com/user-attachments/assets/8fe3c222-3242-40bb-a48e-4473b0051d1d
+
+[下载原片 · 1080p](docs/media/cosmos-genmedia.mp4)
+
+</td>
+<td>
+
+https://github.com/user-attachments/assets/b6e64657-d72c-40af-b134-a4215801ee3f
+
+[下载配音版 · 1080p](docs/media/cosmos-lumina.mp4)
+
+</td>
+</tr>
+</table>
+
+### 界面动效 · 怎样听出动作和反馈？
+
+听右侧 **00:20–00:27**。先听“卡片展开”怎样接到“详情页”，再听“按钮按下”怎样接到“指令已经被接收”。两次操作之间有一次清楚的换气。
+
+<table>
+<tr><th width="50%">Genmedia 原片 · 5:28</th><th width="50%">Lumina + Skill · 2:31</th></tr>
+<tr>
+<td>
+
+https://github.com/user-attachments/assets/6eecde2c-0291-4f3b-ae32-3357d019ace0
+
+[下载原片 · 1080p](docs/media/motion-genmedia.mp4)
+
+</td>
+<td>
+
+https://github.com/user-attachments/assets/7b966fb8-4459-477b-9257-b0b648894e7e
+
+[下载配音版 · 1080p](docs/media/motion-lumina.mp4)
+
+</td>
+</tr>
+</table>
+
+## 实操教程
+
+### 1. 在画布中选择 Skill
+
+在 Lumina 打开 **Canvas → Skill → My Skills**。已有 **Voice Production Studio** 时，在当前对话中选中它即可。首次使用按以下步骤导入。
+
+1. 下载 [voice-production-studio-audio.zip](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/voice-production-studio-audio.zip)，保持 ZIP 格式。
+2. 点 **Create Skill**，名称填 `Voice Production Studio`，简介可填“为旁白、口播和对白编写语音提示词”。
+3. 点 **Upload**，选择 ZIP。确认编辑区出现 `SKILL.md` 后点 **Save**，回到画布，在当前对话的技能菜单中引用它。
+
+准备好逐字稿、说话人和使用场景。需要配合镜头时，再给出能说话的时间范围。只写提示词就能开始练习，生成可播放的声音还需要当前 Agent 接入文生音频工具。
+
+### 2. 用一句台词试音
+
+**练习一 · 先看提示词**
+
+> 请用 Voice Production Studio 为「宇宙－古光」写一份普通话纪录片旁白提示词。保留原句“这束最古老的光，今天仍在我们身边，它就是宇宙微波背景辐射。”像邀请观众一起看夜空，在“身边”后换气，最后的术语连读。只给提示词，暂不生成音频。
+
+一份可以直接提交的提示词如下。
+
+```text
+普通话纪录片旁白。单人近讲，声音沉稳，语速中慢，保留自然呼吸，无配乐和环境声。
+只朗读引号中的原句：“这束最古老的光，今天仍在我们身边，它就是宇宙微波背景辐射。”
+前半句轻声引导。说完“身边”停半拍，再引出概念。完整连读“宇宙微波背景辐射”，平稳收尾。
+```
+
+**练习二 · 直接要一段音频**
+
+> 请用 Voice Production Studio 生成「动效－操作反馈」的普通话旁白，返回可播放的音频。逐字读“卡片展开，你立刻知道它变成了详情页；按钮按下，你确信指令已经被接收。”像在给同事演示操作。每个动作紧接它的反馈，在第二个动作前换气。单人近讲干声，无配乐。
+
+核对时把引号里的话单独读一遍。原词、顺序和重复字都要保留。再看引号外的提示，确认能听出在哪个词停、从哪里接着说。
+
+### 3. 生成音频，放回画面试听
+
+第一条练习确认后，可以接着发“请按刚才的提示词生成「宇宙－古光」，按片段名返回音频。”如果只收到文字，请检查当前 Agent 是否具备文生音频能力，音频仍待生成。
+
+- **先只听声音。** 对照逐字稿，核对数字、专名、中英文混读和重复字。
+- **再看画面。** 概念出现时有没有听清术语？按钮按下时，旁白是否已经讲到了下一步？
+- **最后量时长。** 已有镜头时，可用 `[1.0s:3.0s]` 标明发声窗口。把实际音频放回时间线，按真实起止点检查剪辑。
+
+### 4. 只重做有问题的句子
+
+| 听到的问题 | 可以直接发送的修改要求 |
+| --- | --- |
+| 长术语被拆成两截 | 只改「宇宙－古光」。把换气移到“身边”后面，连读“宇宙微波背景辐射”。原词和声线保持不变。 |
+| 两次操作听成一串 | 只改「动效－操作反馈」。第一组说到“详情页”再换气，从“按钮按下”开始第二组。 |
+| 自然语速下超出镜头 | 保留原稿，告诉我实际超出几秒。我来决定延长镜头，还是先确认一版短稿。 |
+
+试听新旧片段的接缝。交付时把片段名、最终台词、音频文件和实测时长放在一起，方便剪辑时找到对应的版本。
+
+### 换成双人对白
+
+把声音特征写在角色名后，把每次接话的时机放在台词外面。
+
+> 小禾（声音清亮）轻声问：“你，你到了？”第一个“你”后略停。等她说完，阿远再回答：“刚到。”尾字短收。只读角色台词。
+
+先听两个“你”是否都在，再听阿远有没有抢话。用同样的方法试好下一段里最容易听混的一句，再沿用确认过的读法。
+
+**适用范围**　这个版本使用文本描述。要参考已有视频，请提供逐字稿、声音描述和时间窗。真实音色复刻、自动对口型和人声分离需要另行处理。
 
 ## English guide
 
-Download the **[importable ZIP](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/film-production-studio.zip)**, upload it to the agent’s Skills library and enable it for the target Studio agent. The package keeps the existing skill ID `voice-production`. Lumi uses Chinese for project decisions and Lumina uses English. Specify dialogue, caption and delivery languages separately.
+[Download the voice Skill](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/voice-production-studio-audio.zip) and import the ZIP in **Lumina Canvas → Skill → Create Skill → Upload**. Check that `SKILL.md` appears, save, then select **Voice Production Studio** in the current conversation. Lumi defaults to Chinese and Lumina to English for instructions. Specify the language of the recording separately.
 
-Start with a brief and identify which footage may appear in the film. For example, “Cut a 45-second station drama from my rushes. Let us hear the doors close before we see the train leave. Show me three treatments first. Deliver a captioned review cut and a clean master.” For a partial commission, specify the stopping point, such as an approved shooting script or storyboard.
+1. Pick a line with a difficult term or two actions that could run together. Provide the exact words, speaker, intended delivery and any timing constraints.
+2. Ask for a SeedAudio 1.5 prompt, or request playable audio if the agent has a text-to-audio tool. Keep directions outside the spoken line.
+3. Listen once against the script, then against the picture. Revise only the affected line and check the duration of the new take.
 
-The cinematic route moves through research, proposal, screenplay, shot planning, assets, edit, finishing and delivery. Reference-led films include a short playable look test after treatment approval. Documentary and animation projects follow their own production order. The agent requests creative decisions through the host’s native question cards, waits for submission and tracks revisions against the approved version. The host must expose an interactive question tool and the media capabilities required for each job.
+> Create a dry English voiceover for “Card expansion”. Read exactly “The card opens into a detail page. Press the button and the check mark appears.” Speak like a designer demonstrating the interface. Keep each action close to its result and take a breath between the two examples. Return the prompt only.
 
-The optional [edit kit](voice-production/assets/edit-kit) assembles straight-cut picture references from local clips with an optional premixed track. Its QC command decodes the export and checks dimensions, frame rate, total frames and audio-track presence. Final picture, sound and subtitle review is part of delivery. The package and local media path have been checked. Native cards and rendering inside the two Studios await an authorized deployment test.
+In the [video comparisons](#成片对照), unmute the right-hand players. Listen for the long term at **00:57** in the first film and the two action–response pairs at **00:20** in the second. Each player has a separate 1080p download link.
 
-## 流程来源 / Workflow reference
+## 版本与下载
 
-本项目依据 OpenMontage 的制作阶段和审查节点编写适合 Studio 的工作指令。ZIP 包含本仓库的技能、模板和剪辑工具。项目用到的生成模型与渲染服务由宿主提供。[OpenMontage 制作流程](https://github.com/OpenMontageInc/OpenMontage/tree/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745/pipeline_defs) · [电影制作清单](https://github.com/OpenMontageInc/OpenMontage/blob/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745/pipeline_defs/cinematic.yaml)
+| 版本 | 导入包 | 适用任务 |
+| --- | --- | --- |
+| Voice Production Studio | [语音版](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/voice-production-studio-audio.zip) · [兼容下载地址](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/voice-production-studio.zip) | 语音提示词、试音、旁白和对白。两个链接提供同一份包。 |
+| Film Production Studio | [影视版](https://raw.githubusercontent.com/XianlinLu/Voice-Production-Studio/main/film-production-studio.zip) · [使用说明](docs/film-production-studio.md) | 剧本、分镜、素材、剪辑与交付。影视版保留原技能标识 `voice-production`。 |
